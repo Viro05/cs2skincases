@@ -1,0 +1,2950 @@
+{
+  "meta": {
+    "source": "https://raw.githubusercontent.com/ByMykel/CSGO-API/main/public/api/en/crates.json",
+    "generated_by": "build_cases_json.py",
+    "total_cases": 47
+  },
+  "cases": [
+    {
+      "id": "crate-4089",
+      "name": "Chroma 2 Case",
+      "contains": [
+        {
+          "name": "AK-47 | Elite Build",
+          "id": "skin-ea4e27f0cd16"
+        },
+        {
+          "name": "MP7 | Armor Core",
+          "id": "skin-0789e14af0b1"
+        },
+        {
+          "name": "Desert Eagle | Bronze Deco",
+          "id": "skin-7698ea25d00a"
+        },
+        {
+          "name": "P250 | Valence",
+          "id": "skin-4b8851edb204"
+        },
+        {
+          "name": "Negev | Man-o'-war",
+          "id": "skin-fd5699e808a0"
+        },
+        {
+          "name": "Sawed-Off | Origami",
+          "id": "skin-628ddc6f56d0"
+        },
+        {
+          "name": "AWP | Worm God",
+          "id": "skin-c97e27944006"
+        },
+        {
+          "name": "MAG-7 | Heat",
+          "id": "skin-fadb57cf0d51"
+        },
+        {
+          "name": "CZ75-Auto | Pole Position",
+          "id": "skin-e2e874d00715"
+        },
+        {
+          "name": "UMP-45 | Grand Prix",
+          "id": "skin-162f16955942"
+        },
+        {
+          "name": "Five-SeveN | Monkey Business",
+          "id": "skin-b2a5203033ee"
+        },
+        {
+          "name": "Galil AR | Eco",
+          "id": "skin-5224ccf55371"
+        },
+        {
+          "name": "FAMAS | Djinn",
+          "id": "skin-4fa9c490db80"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4233",
+      "name": "Chroma 3 Case",
+      "contains": [
+        {
+          "name": "Dual Berettas | Ventilators",
+          "id": "skin-3de8a2cd3d43"
+        },
+        {
+          "name": "G3SG1 | Orange Crash",
+          "id": "skin-8e1bb1b66b99"
+        },
+        {
+          "name": "M249 | Spectre",
+          "id": "skin-fc1505f10422"
+        },
+        {
+          "name": "MP9 | Bioleak",
+          "id": "skin-6e2ddbfa3638"
+        },
+        {
+          "name": "P2000 | Oceanic",
+          "id": "skin-3903899a4282"
+        },
+        {
+          "name": "Sawed-Off | Fubar",
+          "id": "skin-a7997cc94140"
+        },
+        {
+          "name": "SG 553 | Atlas",
+          "id": "skin-b86e591b7a8e"
+        },
+        {
+          "name": "CZ75-Auto | Red Astor",
+          "id": "skin-e4311574b36e"
+        },
+        {
+          "name": "Galil AR | Firefight",
+          "id": "skin-b60d3982f423"
+        },
+        {
+          "name": "SSG 08 | Ghost Crusader",
+          "id": "skin-896626717e7c"
+        },
+        {
+          "name": "Tec-9 | Re-Entry",
+          "id": "skin-0705abcdd5df"
+        },
+        {
+          "name": "XM1014 | Black Tie",
+          "id": "skin-8a7c514126f7"
+        },
+        {
+          "name": "AUG | Fleet Flock",
+          "id": "skin-cdca99fe25ed"
+        },
+        {
+          "name": "P250 | Asiimov",
+          "id": "skin-b10fdec34656"
+        },
+        {
+          "name": "UMP-45 | Primal Saber",
+          "id": "skin-edb13cbc1a57"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4061",
+      "name": "Chroma Case",
+      "contains": [
+        {
+          "name": "Glock-18 | Catacombs",
+          "id": "skin-db73213412f6"
+        },
+        {
+          "name": "M249 | System Lock",
+          "id": "skin-4c2aae5b0b8d"
+        },
+        {
+          "name": "MP9 | Deadly Poison",
+          "id": "skin-f982be094874"
+        },
+        {
+          "name": "SCAR-20 | Grotto",
+          "id": "skin-d38eab775911"
+        },
+        {
+          "name": "XM1014 | Quicksilver",
+          "id": "skin-024f8ae1278e"
+        },
+        {
+          "name": "Dual Berettas | Urban Shock",
+          "id": "skin-25ead8f88d62"
+        },
+        {
+          "name": "Desert Eagle | Naga",
+          "id": "skin-75138a0c07b3"
+        },
+        {
+          "name": "MAC-10 | Malachite",
+          "id": "skin-4938e7b7b6cd"
+        },
+        {
+          "name": "Sawed-Off | Serenity",
+          "id": "skin-43a9e7d8242e"
+        },
+        {
+          "name": "AK-47 | Cartel",
+          "id": "skin-2a8ebacc14e8"
+        },
+        {
+          "name": "M4A4 | \u9f8d\u738b (Dragon King)",
+          "id": "skin-d6f2e7995a15"
+        },
+        {
+          "name": "P250 | Muertos",
+          "id": "skin-add7770f46d1"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4471",
+      "name": "Clutch Case",
+      "contains": [
+        {
+          "name": "PP-Bizon | Night Riot",
+          "id": "skin-906fd7b3b38a"
+        },
+        {
+          "name": "Five-SeveN | Flame Test",
+          "id": "skin-42a677e4f00a"
+        },
+        {
+          "name": "MP9 | Black Sand",
+          "id": "skin-cbffebebb7f3"
+        },
+        {
+          "name": "P2000 | Urban Hazard",
+          "id": "skin-87386812a8f9"
+        },
+        {
+          "name": "R8 Revolver | Grip",
+          "id": "skin-a70d55eb979d"
+        },
+        {
+          "name": "SG 553 | Aloha",
+          "id": "skin-cb5484f7948e"
+        },
+        {
+          "name": "XM1014 | Oxide Blaze",
+          "id": "skin-ae8080ca847c"
+        },
+        {
+          "name": "Glock-18 | Moonrise",
+          "id": "skin-52971a3886a2"
+        },
+        {
+          "name": "Negev | Lionfish",
+          "id": "skin-58651a482529"
+        },
+        {
+          "name": "Nova | Wild Six",
+          "id": "skin-85bee1ae1898"
+        },
+        {
+          "name": "MAG-7 | SWAG-7",
+          "id": "skin-f0063cb51e43"
+        },
+        {
+          "name": "UMP-45 | Arctic Wolf",
+          "id": "skin-a4ca18460f2c"
+        },
+        {
+          "name": "AUG | Stymphalian",
+          "id": "skin-808553c51871"
+        },
+        {
+          "name": "AWP | Mortis",
+          "id": "skin-c41637779316"
+        },
+        {
+          "name": "USP-S | Cortex",
+          "id": "skin-3901933d5e47"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4669",
+      "name": "CS20 Case",
+      "contains": [
+        {
+          "name": "Dual Berettas | Elite 1.6",
+          "id": "skin-2643362b3ca1"
+        },
+        {
+          "name": "Tec-9 | Flash Out",
+          "id": "skin-e796c9afdfc3"
+        },
+        {
+          "name": "MAC-10 | Classic Crate",
+          "id": "skin-d136bb4f23cb"
+        },
+        {
+          "name": "MAG-7 | Popdog",
+          "id": "skin-25cbd4e0e058"
+        },
+        {
+          "name": "SCAR-20 | Assault",
+          "id": "skin-df8e665e3faa"
+        },
+        {
+          "name": "FAMAS | Decommissioned",
+          "id": "skin-5f1459fc89ae"
+        },
+        {
+          "name": "Glock-18 | Sacrifice",
+          "id": "skin-dbf88f552c6d"
+        },
+        {
+          "name": "M249 | Aztec",
+          "id": "skin-0ca39d6a9fe2"
+        },
+        {
+          "name": "MP5-SD | Agent",
+          "id": "skin-4ef86547d990"
+        },
+        {
+          "name": "Five-SeveN | Buddy",
+          "id": "skin-31de22ad9746"
+        },
+        {
+          "name": "P250 | Inferno",
+          "id": "skin-5bcef416d83b"
+        },
+        {
+          "name": "UMP-45 | Plastique",
+          "id": "skin-520d7a1ce647"
+        },
+        {
+          "name": "MP9 | Hydra",
+          "id": "skin-97024f744394"
+        },
+        {
+          "name": "P90 | Nostalgia",
+          "id": "skin-082000871d86"
+        },
+        {
+          "name": "AUG | Death by Puppy",
+          "id": "skin-29ac998e7985"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4001",
+      "name": "CS:GO Weapon Case",
+      "contains": [
+        {
+          "name": "MP7 | Skulls",
+          "id": "skin-2ca8cb95f31e"
+        },
+        {
+          "name": "AUG | Wings",
+          "id": "skin-b4a128e52d9e"
+        },
+        {
+          "name": "SG 553 | Ultraviolet",
+          "id": "skin-679e953fac9d"
+        },
+        {
+          "name": "Glock-18 | Dragon Tattoo",
+          "id": "skin-75c8474d12a2"
+        },
+        {
+          "name": "USP-S | Dark Water",
+          "id": "skin-3061aea08996"
+        },
+        {
+          "name": "M4A1-S | Dark Water",
+          "id": "skin-795d725893f2"
+        },
+        {
+          "name": "AK-47 | Case Hardened",
+          "id": "skin-5fd3ee42a6c4"
+        },
+        {
+          "name": "Desert Eagle | Hypnotic",
+          "id": "skin-be4448a9c6e2"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4004",
+      "name": "CS:GO Weapon Case 2",
+      "contains": [
+        {
+          "name": "Tec-9 | Blue Titanium",
+          "id": "skin-e33e3bfd50ec"
+        },
+        {
+          "name": "M4A1-S | Blood Tiger",
+          "id": "skin-c0f5c14db9e0"
+        },
+        {
+          "name": "FAMAS | Hexane",
+          "id": "skin-c93cab7179a8"
+        },
+        {
+          "name": "P250 | Hive",
+          "id": "skin-723e1f966ac7"
+        },
+        {
+          "name": "SCAR-20 | Crimson Web",
+          "id": "skin-34e83f4550da"
+        },
+        {
+          "name": "Five-SeveN | Case Hardened",
+          "id": "skin-133e4c36778f"
+        },
+        {
+          "name": "MP9 | Hypnotic",
+          "id": "skin-78690c7d603a"
+        },
+        {
+          "name": "Nova | Graphite",
+          "id": "skin-50f6780f1a24"
+        },
+        {
+          "name": "Dual Berettas | Hemoglobin",
+          "id": "skin-5eadf3687ff5"
+        },
+        {
+          "name": "P90 | Cold Blooded",
+          "id": "skin-236347a195bd"
+        },
+        {
+          "name": "USP-S | Serum",
+          "id": "skin-0a4f3191b0d1"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4010",
+      "name": "CS:GO Weapon Case 3",
+      "contains": [
+        {
+          "name": "CZ75-Auto | Crimson Web",
+          "id": "skin-5a5917ab52b0"
+        },
+        {
+          "name": "P2000 | Red FragCam",
+          "id": "skin-ea39a500354e"
+        },
+        {
+          "name": "Dual Berettas | Panther",
+          "id": "skin-c5fb77a6d76c"
+        },
+        {
+          "name": "USP-S | Stainless",
+          "id": "skin-739d10d062d3"
+        },
+        {
+          "name": "Glock-18 | Blue Fissure",
+          "id": "skin-46fa4ce20e23"
+        },
+        {
+          "name": "CZ75-Auto | Tread Plate",
+          "id": "skin-9ed635da7e55"
+        },
+        {
+          "name": "Tec-9 | Titanium Bit",
+          "id": "skin-ce20dbe572e3"
+        },
+        {
+          "name": "Desert Eagle | Heirloom",
+          "id": "skin-6730ed01353f"
+        },
+        {
+          "name": "Five-SeveN | Copper Galaxy",
+          "id": "skin-5a5e6018f632"
+        },
+        {
+          "name": "CZ75-Auto | The Fuschia Is Now",
+          "id": "skin-a7feff53ac53"
+        },
+        {
+          "name": "P250 | Undertow",
+          "id": "skin-1e5240e9d466"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4548",
+      "name": "Danger Zone Case",
+      "contains": [
+        {
+          "name": "MP9 | Modest Threat",
+          "id": "skin-53d8377fc006"
+        },
+        {
+          "name": "Glock-18 | Oxide Blaze",
+          "id": "skin-0b23f3cc7633"
+        },
+        {
+          "name": "Nova | Wood Fired",
+          "id": "skin-3a61ea6e759f"
+        },
+        {
+          "name": "M4A4 | Magnesium",
+          "id": "skin-a5017daf162c"
+        },
+        {
+          "name": "Sawed-Off | Black Sand",
+          "id": "skin-d85d77873f80"
+        },
+        {
+          "name": "SG 553 | Danger Close",
+          "id": "skin-dd5985c30bd8"
+        },
+        {
+          "name": "Tec-9 | Fubar",
+          "id": "skin-876587e47bdc"
+        },
+        {
+          "name": "G3SG1 | Scavenger",
+          "id": "skin-aa544d78f97f"
+        },
+        {
+          "name": "Galil AR | Signal",
+          "id": "skin-21f65eaf09eb"
+        },
+        {
+          "name": "MAC-10 | Pipe Down",
+          "id": "skin-5bd6cfc7249e"
+        },
+        {
+          "name": "P250 | Nevermore",
+          "id": "skin-f0ba15d1b486"
+        },
+        {
+          "name": "USP-S | Flashback",
+          "id": "skin-9e44f13c59da"
+        },
+        {
+          "name": "UMP-45 | Momentum",
+          "id": "skin-84a10128334c"
+        },
+        {
+          "name": "Desert Eagle | Mecha Industries",
+          "id": "skin-a79b5b4ad623"
+        },
+        {
+          "name": "MP5-SD | Phosphor",
+          "id": "skin-aa2d649aeaf6"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4818",
+      "name": "Dreams & Nightmares Case",
+      "contains": [
+        {
+          "name": "Five-SeveN | Scrawl",
+          "id": "skin-ee6dee51b1f5"
+        },
+        {
+          "name": "MAC-10 | Ensnared",
+          "id": "skin-7b9cc6bc31ef"
+        },
+        {
+          "name": "MAG-7 | Foresight",
+          "id": "skin-c8ccc993ef98"
+        },
+        {
+          "name": "MP5-SD | Necro Jr.",
+          "id": "skin-0571189c0ca3"
+        },
+        {
+          "name": "P2000 | Lifted Spirits",
+          "id": "skin-75edb16f0014"
+        },
+        {
+          "name": "SCAR-20 | Poultrygeist",
+          "id": "skin-2c6b935bb4eb"
+        },
+        {
+          "name": "Sawed-Off | Spirit Board",
+          "id": "skin-3da25779ee2d"
+        },
+        {
+          "name": "PP-Bizon | Space Cat",
+          "id": "skin-10f8a820b8dc"
+        },
+        {
+          "name": "G3SG1 | Dream Glade",
+          "id": "skin-a5efcaeb15ee"
+        },
+        {
+          "name": "M4A1-S | Night Terror",
+          "id": "skin-ec2dd0814c74"
+        },
+        {
+          "name": "XM1014 | Zombie Offensive",
+          "id": "skin-5f6eb8a4271e"
+        },
+        {
+          "name": "USP-S | Ticket to Hell",
+          "id": "skin-f3392bb443bc"
+        },
+        {
+          "name": "Dual Berettas | Melondrama",
+          "id": "skin-53e4dc76b3e5"
+        },
+        {
+          "name": "FAMAS | Rapid Eye Movement",
+          "id": "skin-c1ded03e3025"
+        },
+        {
+          "name": "MP7 | Abyssal Apparition",
+          "id": "skin-335f1a313262"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4002",
+      "name": "eSports 2013 Case",
+      "contains": [
+        {
+          "name": "M4A4 | Faded Zebra",
+          "id": "skin-dff11cd5eb08"
+        },
+        {
+          "name": "MAG-7 | Memento",
+          "id": "skin-ee167748ce8e"
+        },
+        {
+          "name": "FAMAS | Doomkitty",
+          "id": "skin-ca8015dddec8"
+        },
+        {
+          "name": "Galil AR | Orange DDPAT",
+          "id": "skin-58ebdc0919d4"
+        },
+        {
+          "name": "Sawed-Off | Orange DDPAT",
+          "id": "skin-f5dbec4db0bf"
+        },
+        {
+          "name": "P250 | Splash",
+          "id": "skin-8ba50607cea6"
+        },
+        {
+          "name": "AK-47 | Red Laminate",
+          "id": "skin-c9d3fc33bc01"
+        },
+        {
+          "name": "AWP | BOOM",
+          "id": "skin-e668bc5f90c6"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4005",
+      "name": "eSports 2013 Winter Case",
+      "contains": [
+        {
+          "name": "Galil AR | Blue Titanium",
+          "id": "skin-0754464c778a"
+        },
+        {
+          "name": "Five-SeveN | Nightshade",
+          "id": "skin-aded62e080e7"
+        },
+        {
+          "name": "PP-Bizon | Water Sigil",
+          "id": "skin-e961fd7b877c"
+        },
+        {
+          "name": "Nova | Ghost Camo",
+          "id": "skin-01e00aac253c"
+        },
+        {
+          "name": "G3SG1 | Azure Zebra",
+          "id": "skin-2eb53e528c9d"
+        },
+        {
+          "name": "P250 | Steel Disruption",
+          "id": "skin-95bf58d18d49"
+        },
+        {
+          "name": "AK-47 | Blue Laminate",
+          "id": "skin-1970fa831101"
+        },
+        {
+          "name": "P90 | Blind Spot",
+          "id": "skin-9dda48565918"
+        },
+        {
+          "name": "FAMAS | Afterimage",
+          "id": "skin-3cc5305a5141"
+        },
+        {
+          "name": "AWP | Electric Hive",
+          "id": "skin-b712400e97a9"
+        },
+        {
+          "name": "Desert Eagle | Cobalt Disruption",
+          "id": "skin-6747a1a6fb43"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4019",
+      "name": "eSports 2014 Summer Case",
+      "contains": [
+        {
+          "name": "SSG 08 | Dark Water",
+          "id": "skin-5630a9574cdf"
+        },
+        {
+          "name": "MAC-10 | Ultraviolet",
+          "id": "skin-730314e8501f"
+        },
+        {
+          "name": "USP-S | Blood Tiger",
+          "id": "skin-60bd7f6cf084"
+        },
+        {
+          "name": "CZ75-Auto | Hexane",
+          "id": "skin-8022c136c58f"
+        },
+        {
+          "name": "Negev | Bratatat",
+          "id": "skin-3e77fbc7c6c1"
+        },
+        {
+          "name": "XM1014 | Red Python",
+          "id": "skin-bfe288b0397e"
+        },
+        {
+          "name": "PP-Bizon | Blue Streak",
+          "id": "skin-15b7d57d04c1"
+        },
+        {
+          "name": "P90 | Virus",
+          "id": "skin-7ee5e2765bfa"
+        },
+        {
+          "name": "MP7 | Ocean Foam",
+          "id": "skin-0596698b2488"
+        },
+        {
+          "name": "Glock-18 | Steel Disruption",
+          "id": "skin-dc7e8554bda0"
+        },
+        {
+          "name": "Desert Eagle | Crimson Web",
+          "id": "skin-23f9c7c6a6d9"
+        },
+        {
+          "name": "AUG | Bengal Tiger",
+          "id": "skin-571dcb1f6c86"
+        },
+        {
+          "name": "Nova | Bloomstick",
+          "id": "skin-f2779230030e"
+        },
+        {
+          "name": "AWP | Corticera",
+          "id": "skin-d0203eae8335"
+        },
+        {
+          "name": "P2000 | Corticera",
+          "id": "skin-daaabfa27042"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4091",
+      "name": "Falchion Case",
+      "contains": [
+        {
+          "name": "Galil AR | Rocket Pop",
+          "id": "skin-8ba4193b0479"
+        },
+        {
+          "name": "Glock-18 | Bunsen Burner",
+          "id": "skin-e09d999344e2"
+        },
+        {
+          "name": "Nova | Ranger",
+          "id": "skin-22079bd55cef"
+        },
+        {
+          "name": "P90 | Elite Build",
+          "id": "skin-41bdac7bd0a9"
+        },
+        {
+          "name": "UMP-45 | Riot",
+          "id": "skin-a5809e8daa76"
+        },
+        {
+          "name": "USP-S | Torque",
+          "id": "skin-982f2e59bfda"
+        },
+        {
+          "name": "FAMAS | Neural Net",
+          "id": "skin-4d0cb66e0e31"
+        },
+        {
+          "name": "M4A4 | Evil Daimyo",
+          "id": "skin-b587b6dd9b9b"
+        },
+        {
+          "name": "MP9 | Ruby Poison Dart",
+          "id": "skin-e1e7a9cee96e"
+        },
+        {
+          "name": "Negev | Loudmouth",
+          "id": "skin-4af8cd1ab41d"
+        },
+        {
+          "name": "P2000 | Handgun",
+          "id": "skin-5b9aeeb9ad89"
+        },
+        {
+          "name": "CZ75-Auto | Yellow Jacket",
+          "id": "skin-e33988dc3569"
+        },
+        {
+          "name": "MP7 | Nemesis",
+          "id": "skin-5b44cad3a5da"
+        },
+        {
+          "name": "SG 553 | Cyrex",
+          "id": "skin-f0772ea6839f"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-7007",
+      "name": "Fever Case",
+      "contains": [
+        {
+          "name": "M4A4 | Choppa",
+          "id": "skin-5626422553f8"
+        },
+        {
+          "name": "MAG-7 | Resupply",
+          "id": "skin-78ea15f33e22"
+        },
+        {
+          "name": "SSG 08 | Memorial",
+          "id": "skin-a8cc985f8710"
+        },
+        {
+          "name": "P2000 | Sure Grip",
+          "id": "skin-8bda61ff439a"
+        },
+        {
+          "name": "USP-S | PC-GRN",
+          "id": "skin-0fbe55711fa6"
+        },
+        {
+          "name": "MP9 | Nexus",
+          "id": "skin-038541568496"
+        },
+        {
+          "name": "XM1014 | Mockingbird",
+          "id": "skin-e0eec3353ea4"
+        },
+        {
+          "name": "Desert Eagle | Serpent Strike",
+          "id": "skin-4515a7cdcc74"
+        },
+        {
+          "name": "Zeus x27 | Tosai",
+          "id": "skin-27a11235665e"
+        },
+        {
+          "name": "Nova | Rising Sun",
+          "id": "skin-aef077455139"
+        },
+        {
+          "name": "Galil AR | Control",
+          "id": "skin-f2567cfebfb7"
+        },
+        {
+          "name": "P90 | Wave Breaker",
+          "id": "skin-ff75c4a68dbd"
+        },
+        {
+          "name": "AK-47 | Searing Rage",
+          "id": "skin-4c2e3face5fd"
+        },
+        {
+          "name": "Glock-18 | Shinobu",
+          "id": "skin-a7838b4ba71f"
+        },
+        {
+          "name": "UMP-45 | K.O. Factory",
+          "id": "skin-5a6a2858b51d"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4698",
+      "name": "Fracture Case",
+      "contains": [
+        {
+          "name": "Negev | Ultralight",
+          "id": "skin-2c80164190d1"
+        },
+        {
+          "name": "P2000 | Gnarled",
+          "id": "skin-d45805538999"
+        },
+        {
+          "name": "SG 553 | Ol' Rusty",
+          "id": "skin-d4fffad08ab6"
+        },
+        {
+          "name": "SSG 08 | Mainframe 001",
+          "id": "skin-4bcbe71aa61d"
+        },
+        {
+          "name": "P250 | Cassette",
+          "id": "skin-94b035806a51"
+        },
+        {
+          "name": "P90 | Freight",
+          "id": "skin-7e9cf6e60b9f"
+        },
+        {
+          "name": "PP-Bizon | Runic",
+          "id": "skin-aba458e888aa"
+        },
+        {
+          "name": "MAG-7 | Monster Call",
+          "id": "skin-0fd1ba0e61e0"
+        },
+        {
+          "name": "Tec-9 | Brother",
+          "id": "skin-609ca5fc7896"
+        },
+        {
+          "name": "MAC-10 | Allure",
+          "id": "skin-c16825526581"
+        },
+        {
+          "name": "Galil AR | Connexion",
+          "id": "skin-736275bed39d"
+        },
+        {
+          "name": "MP5-SD | Kitbash",
+          "id": "skin-527de8ce168e"
+        },
+        {
+          "name": "M4A4 | Tooth Fairy",
+          "id": "skin-1e9229953491"
+        },
+        {
+          "name": "Glock-18 | Vogue",
+          "id": "skin-6e390882e9a0"
+        },
+        {
+          "name": "XM1014 | Entombed",
+          "id": "skin-daae504f859c"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-7003",
+      "name": "Gallery Case",
+      "contains": [
+        {
+          "name": "USP-S | 27",
+          "id": "skin-5b2502fc6ca2"
+        },
+        {
+          "name": "Desert Eagle | Calligraffiti",
+          "id": "skin-48039a85c871"
+        },
+        {
+          "name": "MP5-SD | Statics",
+          "id": "skin-63ed7bb762a0"
+        },
+        {
+          "name": "AUG | Luxe Trim",
+          "id": "skin-f0c2d895b50d"
+        },
+        {
+          "name": "M249 | Hypnosis",
+          "id": "skin-c7c133807ad6"
+        },
+        {
+          "name": "R8 Revolver | Tango",
+          "id": "skin-3604c7754aa6"
+        },
+        {
+          "name": "SCAR-20 | Trail Blazer",
+          "id": "skin-03f6e200c8b6"
+        },
+        {
+          "name": "M4A4 | Turbine",
+          "id": "skin-6bdcfb1366c6"
+        },
+        {
+          "name": "Dual Berettas | Hydro Strike",
+          "id": "skin-8300a7de7ac6"
+        },
+        {
+          "name": "MAC-10 | Saib\u0101 Oni",
+          "id": "skin-1328a63c72b5"
+        },
+        {
+          "name": "P90 | Randy Rush",
+          "id": "skin-39f40ce9d13d"
+        },
+        {
+          "name": "SSG 08 | Rapid Transit",
+          "id": "skin-05b22d280618"
+        },
+        {
+          "name": "AK-47 | The Outsiders",
+          "id": "skin-ad56dc47a4c4"
+        },
+        {
+          "name": "P250 | Epicenter",
+          "id": "skin-71be2ee4feeb"
+        },
+        {
+          "name": "UMP-45 | Neo-Noir",
+          "id": "skin-52c02605493f"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4281",
+      "name": "Gamma 2 Case",
+      "contains": [
+        {
+          "name": "CZ75-Auto | Imprint",
+          "id": "skin-44edcae0251b"
+        },
+        {
+          "name": "Five-SeveN | Scumbria",
+          "id": "skin-034f9e819612"
+        },
+        {
+          "name": "G3SG1 | Ventilator",
+          "id": "skin-2455f7e4f242"
+        },
+        {
+          "name": "Negev | Dazzle",
+          "id": "skin-3470c859db1d"
+        },
+        {
+          "name": "P90 | Grim",
+          "id": "skin-b15a3a34433b"
+        },
+        {
+          "name": "UMP-45 | Briefing",
+          "id": "skin-2826d766adf3"
+        },
+        {
+          "name": "XM1014 | Slipstream",
+          "id": "skin-081963f17f9c"
+        },
+        {
+          "name": "Desert Eagle | Directive",
+          "id": "skin-02e5c0a4a714"
+        },
+        {
+          "name": "Glock-18 | Weasel",
+          "id": "skin-0e48389f836a"
+        },
+        {
+          "name": "MAG-7 | Petroglyph",
+          "id": "skin-18a6943d8cc2"
+        },
+        {
+          "name": "SCAR-20 | Powercore",
+          "id": "skin-9c61185e3e75"
+        },
+        {
+          "name": "SG 553 | Triarch",
+          "id": "skin-1dad3beb1452"
+        },
+        {
+          "name": "AUG | Syd Mead",
+          "id": "skin-ba00fd57f9ef"
+        },
+        {
+          "name": "MP9 | Airlock",
+          "id": "skin-f07fb63926b7"
+        },
+        {
+          "name": "Tec-9 | Fuel Injector",
+          "id": "skin-23a0601d3273"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4236",
+      "name": "Gamma Case",
+      "contains": [
+        {
+          "name": "Five-SeveN | Violent Daimyo",
+          "id": "skin-f4418cce494a"
+        },
+        {
+          "name": "MAC-10 | Carnivore",
+          "id": "skin-5c202c8939b2"
+        },
+        {
+          "name": "Nova | Exo",
+          "id": "skin-aa93f10a9c96"
+        },
+        {
+          "name": "P250 | Iron Clad",
+          "id": "skin-6736df07aec5"
+        },
+        {
+          "name": "PP-Bizon | Harvester",
+          "id": "skin-63aa6463689b"
+        },
+        {
+          "name": "SG 553 | Aerial",
+          "id": "skin-f7201f00d647"
+        },
+        {
+          "name": "Tec-9 | Ice Cap",
+          "id": "skin-82e19c21d6d0"
+        },
+        {
+          "name": "AUG | Aristocrat",
+          "id": "skin-d88fbf7ef8e1"
+        },
+        {
+          "name": "AWP | Phobos",
+          "id": "skin-78882aeeb9a7"
+        },
+        {
+          "name": "P90 | Chopper",
+          "id": "skin-31a18fdabe59"
+        },
+        {
+          "name": "R8 Revolver | Reboot",
+          "id": "skin-1b8d8987488f"
+        },
+        {
+          "name": "Sawed-Off | Limelight",
+          "id": "skin-33872c48a8e5"
+        },
+        {
+          "name": "M4A4 | Desolate Space",
+          "id": "skin-ca4eb6f53d0e"
+        },
+        {
+          "name": "P2000 | Imperial Dragon",
+          "id": "skin-76967e1c919f"
+        },
+        {
+          "name": "SCAR-20 | Bloodsport",
+          "id": "skin-9a2cefa49e12"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4288",
+      "name": "Glove Case",
+      "contains": [
+        {
+          "name": "CZ75-Auto | Polymer",
+          "id": "skin-6f20b68a8c63"
+        },
+        {
+          "name": "Glock-18 | Ironwork",
+          "id": "skin-19a7e921eb77"
+        },
+        {
+          "name": "MP7 | Cirrus",
+          "id": "skin-df49957ef56b"
+        },
+        {
+          "name": "Galil AR | Black Sand",
+          "id": "skin-2c0ae1658110"
+        },
+        {
+          "name": "MP9 | Sand Scale",
+          "id": "skin-40273e06d839"
+        },
+        {
+          "name": "MAG-7 | Sonar",
+          "id": "skin-cc6ec471ea94"
+        },
+        {
+          "name": "P2000 | Turf",
+          "id": "skin-d044427dd6f6"
+        },
+        {
+          "name": "Dual Berettas | Royal Consorts",
+          "id": "skin-54963e630d31"
+        },
+        {
+          "name": "G3SG1 | Stinger",
+          "id": "skin-00b8673938d7"
+        },
+        {
+          "name": "M4A1-S | Flashback",
+          "id": "skin-3795f6827a11"
+        },
+        {
+          "name": "Nova | Gila",
+          "id": "skin-b935cdf1da4b"
+        },
+        {
+          "name": "USP-S | Cyrex",
+          "id": "skin-95653cc7fb0e"
+        },
+        {
+          "name": "FAMAS | Mecha Industries",
+          "id": "skin-ea2876c00b6b"
+        },
+        {
+          "name": "P90 | Shallow Grave",
+          "id": "skin-6772919e8e84"
+        },
+        {
+          "name": "Sawed-Off | Wasteland Princess",
+          "id": "skin-9a257b12e3fd"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4482",
+      "name": "Horizon Case",
+      "contains": [
+        {
+          "name": "AUG | Amber Slipstream",
+          "id": "skin-95fae4f18169"
+        },
+        {
+          "name": "Dual Berettas | Shred",
+          "id": "skin-f52c5b815155"
+        },
+        {
+          "name": "Glock-18 | Warhawk",
+          "id": "skin-232f3ddb22d4"
+        },
+        {
+          "name": "MP9 | Capillary",
+          "id": "skin-9b785997e60c"
+        },
+        {
+          "name": "P90 | Traction",
+          "id": "skin-51560c383375"
+        },
+        {
+          "name": "R8 Revolver | Survivalist",
+          "id": "skin-82eac137c2ae"
+        },
+        {
+          "name": "Tec-9 | Snek-9",
+          "id": "skin-3c454adf5bdd"
+        },
+        {
+          "name": "CZ75-Auto | Eco",
+          "id": "skin-25f54c22ac43"
+        },
+        {
+          "name": "G3SG1 | High Seas",
+          "id": "skin-d08b1f9525cb"
+        },
+        {
+          "name": "Nova | Toy Soldier",
+          "id": "skin-069a62a128f1"
+        },
+        {
+          "name": "AWP | PAW",
+          "id": "skin-860a0652d07a"
+        },
+        {
+          "name": "MP7 | Powercore",
+          "id": "skin-30b1165ab5bc"
+        },
+        {
+          "name": "M4A1-S | Nightmare",
+          "id": "skin-2746c427a1c5"
+        },
+        {
+          "name": "Sawed-Off | Devourer",
+          "id": "skin-9d723cee972d"
+        },
+        {
+          "name": "FAMAS | Eye of Athena",
+          "id": "skin-5af9f375159d"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4017",
+      "name": "Huntsman Weapon Case",
+      "contains": [
+        {
+          "name": "Tec-9 | Isaac",
+          "id": "skin-bc677a3996cc"
+        },
+        {
+          "name": "SSG 08 | Slashed",
+          "id": "skin-6d203a8fcdb1"
+        },
+        {
+          "name": "Galil AR | Kami",
+          "id": "skin-b0c960e25016"
+        },
+        {
+          "name": "CZ75-Auto | Twist",
+          "id": "skin-6649e8ef90bf"
+        },
+        {
+          "name": "P90 | Module",
+          "id": "skin-b0409a64842e"
+        },
+        {
+          "name": "P2000 | Pulse",
+          "id": "skin-47c5420fd212"
+        },
+        {
+          "name": "AUG | Torque",
+          "id": "skin-421b4d58b3c3"
+        },
+        {
+          "name": "PP-Bizon | Antique",
+          "id": "skin-7cfcd56e9168"
+        },
+        {
+          "name": "XM1014 | Heaven Guard",
+          "id": "skin-817e4764952b"
+        },
+        {
+          "name": "MAC-10 | Tatter",
+          "id": "skin-148586fd3375"
+        },
+        {
+          "name": "M4A1-S | Atomic Alloy",
+          "id": "skin-196d87753c91"
+        },
+        {
+          "name": "SCAR-20 | Cyrex",
+          "id": "skin-bc6a17b8b04c"
+        },
+        {
+          "name": "USP-S | Caiman",
+          "id": "skin-6fcc0ba62469"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4904",
+      "name": "Kilowatt Case",
+      "contains": [
+        {
+          "name": "Dual Berettas | Hideout",
+          "id": "skin-8d6879f0a2bc"
+        },
+        {
+          "name": "MAC-10 | Light Box",
+          "id": "skin-543d85d8ca60"
+        },
+        {
+          "name": "Nova | Dark Sigil",
+          "id": "skin-baa1adba3189"
+        },
+        {
+          "name": "SSG 08 | Dezastre",
+          "id": "skin-c176fd51f6b9"
+        },
+        {
+          "name": "Tec-9 | Slag",
+          "id": "skin-80f2ee4e940f"
+        },
+        {
+          "name": "UMP-45 | Motorized",
+          "id": "skin-806137e84f73"
+        },
+        {
+          "name": "XM1014 | Irezumi",
+          "id": "skin-8c2ae17ac090"
+        },
+        {
+          "name": "Glock-18 | Block-18",
+          "id": "skin-2c04c0201892"
+        },
+        {
+          "name": "M4A4 | Etch Lord",
+          "id": "skin-0e160542d6d4"
+        },
+        {
+          "name": "Five-SeveN | Hybrid",
+          "id": "skin-204c9ef36369"
+        },
+        {
+          "name": "MP7 | Just Smile",
+          "id": "skin-48f9126df040"
+        },
+        {
+          "name": "Sawed-Off | Analog Input",
+          "id": "skin-d0653c0aaf2f"
+        },
+        {
+          "name": "M4A1-S | Black Lotus",
+          "id": "skin-63c1d72b8501"
+        },
+        {
+          "name": "Zeus x27 | Olympus",
+          "id": "skin-9eb2feb216c5"
+        },
+        {
+          "name": "USP-S | Jawbreaker",
+          "id": "skin-803657465fa6"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4003",
+      "name": "Operation Bravo Case",
+      "contains": [
+        {
+          "name": "SG 553 | Wave Spray",
+          "id": "skin-2d74b85300d2"
+        },
+        {
+          "name": "Dual Berettas | Black Limba",
+          "id": "skin-d3c029086736"
+        },
+        {
+          "name": "Nova | Tempest",
+          "id": "skin-353d0fe2cbd6"
+        },
+        {
+          "name": "Galil AR | Shattered",
+          "id": "skin-9dc89a8890a8"
+        },
+        {
+          "name": "UMP-45 | Bone Pile",
+          "id": "skin-8d4ed32149ee"
+        },
+        {
+          "name": "G3SG1 | Demeter",
+          "id": "skin-936ee5da3f8c"
+        },
+        {
+          "name": "USP-S | Overgrowth",
+          "id": "skin-acea8e851fd7"
+        },
+        {
+          "name": "M4A4 | Zirka",
+          "id": "skin-1d49604dde9e"
+        },
+        {
+          "name": "MAC-10 | Graven",
+          "id": "skin-2af390dd512c"
+        },
+        {
+          "name": "M4A1-S | Bright Water",
+          "id": "skin-e31ccc486589"
+        },
+        {
+          "name": "P90 | Emerald Dragon",
+          "id": "skin-da401ae2ca2e"
+        },
+        {
+          "name": "P2000 | Ocean Foam",
+          "id": "skin-b4a45f1fac9d"
+        },
+        {
+          "name": "AWP | Graphite",
+          "id": "skin-278adf18c50e"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4018",
+      "name": "Operation Breakout Weapon Case",
+      "contains": [
+        {
+          "name": "MP7 | Urban Hazard",
+          "id": "skin-cab4b847a978"
+        },
+        {
+          "name": "Negev | Desert-Strike",
+          "id": "skin-a3cdd0b6440e"
+        },
+        {
+          "name": "P2000 | Ivory",
+          "id": "skin-70f8ab3bec6b"
+        },
+        {
+          "name": "SSG 08 | Abyss",
+          "id": "skin-ded653e7bd24"
+        },
+        {
+          "name": "UMP-45 | Labyrinth",
+          "id": "skin-4446c57d24ed"
+        },
+        {
+          "name": "PP-Bizon | Osiris",
+          "id": "skin-5e748c63e9a7"
+        },
+        {
+          "name": "CZ75-Auto | Tigris",
+          "id": "skin-c80f871a746d"
+        },
+        {
+          "name": "Nova | Koi",
+          "id": "skin-b029cb49c14f"
+        },
+        {
+          "name": "P250 | Supernova",
+          "id": "skin-bf19fabb24ef"
+        },
+        {
+          "name": "Desert Eagle | Conspiracy",
+          "id": "skin-ec1689ee3e4c"
+        },
+        {
+          "name": "Five-SeveN | Fowl Play",
+          "id": "skin-897d2a01202c"
+        },
+        {
+          "name": "Glock-18 | Water Elemental",
+          "id": "skin-c879dd5925b2"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4717",
+      "name": "Operation Broken Fang Case",
+      "contains": [
+        {
+          "name": "CZ75-Auto | Vendetta",
+          "id": "skin-6739b9d43b7d"
+        },
+        {
+          "name": "P90 | Cocoa Rampage",
+          "id": "skin-2b3bc760fbf0"
+        },
+        {
+          "name": "G3SG1 | Digital Mesh",
+          "id": "skin-6f675fd9f54c"
+        },
+        {
+          "name": "Galil AR | Vandal",
+          "id": "skin-ff88be94bdd8"
+        },
+        {
+          "name": "P250 | Contaminant",
+          "id": "skin-ad97dc533b07"
+        },
+        {
+          "name": "M249 | Deep Relief",
+          "id": "skin-4c1d61428041"
+        },
+        {
+          "name": "MP5-SD | Condition Zero",
+          "id": "skin-c93ccd1731fc"
+        },
+        {
+          "name": "AWP | Exoskeleton",
+          "id": "skin-a89bff508437"
+        },
+        {
+          "name": "Dual Berettas | Dezastre",
+          "id": "skin-f6e2834cc427"
+        },
+        {
+          "name": "Nova | Clear Polymer",
+          "id": "skin-be0f8a429ce6"
+        },
+        {
+          "name": "SSG 08 | Parallax",
+          "id": "skin-aeb0591ce152"
+        },
+        {
+          "name": "UMP-45 | Gold Bismuth",
+          "id": "skin-b154f1229365"
+        },
+        {
+          "name": "Five-SeveN | Fairy Tale",
+          "id": "skin-2e2b5cf9fae7"
+        },
+        {
+          "name": "M4A4 | Cyber Security",
+          "id": "skin-a3b9b4db1604"
+        },
+        {
+          "name": "USP-S | Monster Mashup",
+          "id": "skin-8190f382bffd"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4352",
+      "name": "Operation Hydra Case",
+      "contains": [
+        {
+          "name": "USP-S | Blueprint",
+          "id": "skin-d2ff95e10b1f"
+        },
+        {
+          "name": "FAMAS | Macabre",
+          "id": "skin-72470f196aad"
+        },
+        {
+          "name": "M4A1-S | Briefing",
+          "id": "skin-c254f71da49b"
+        },
+        {
+          "name": "MAC-10 | Aloha",
+          "id": "skin-3f4120c9e552"
+        },
+        {
+          "name": "MAG-7 | Hard Water",
+          "id": "skin-f316468861b1"
+        },
+        {
+          "name": "Tec-9 | Cut Out",
+          "id": "skin-83039fec2ec8"
+        },
+        {
+          "name": "UMP-45 | Metal Flowers",
+          "id": "skin-289b0ffc81ae"
+        },
+        {
+          "name": "AK-47 | Orbit Mk01",
+          "id": "skin-b54386e7c78c"
+        },
+        {
+          "name": "P2000 | Woodsman",
+          "id": "skin-ebbde3e289ee"
+        },
+        {
+          "name": "P250 | Red Rock",
+          "id": "skin-a73d69feecaf"
+        },
+        {
+          "name": "P90 | Death Grip",
+          "id": "skin-73449301d7a3"
+        },
+        {
+          "name": "SSG 08 | Death's Head",
+          "id": "skin-d9516fc63729"
+        },
+        {
+          "name": "Dual Berettas | Cobra Strike",
+          "id": "skin-81ad76182a96"
+        },
+        {
+          "name": "Galil AR | Sugar Rush",
+          "id": "skin-99def93a5fe2"
+        },
+        {
+          "name": "M4A4 | Hellfire",
+          "id": "skin-12d0c696aacd"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4011",
+      "name": "Operation Phoenix Weapon Case",
+      "contains": [
+        {
+          "name": "UMP-45 | Corporal",
+          "id": "skin-ad06f39c3d8b"
+        },
+        {
+          "name": "Negev | Terrain",
+          "id": "skin-bf1fcaf8bccb"
+        },
+        {
+          "name": "Tec-9 | Sandstorm",
+          "id": "skin-4b1f4693e6df"
+        },
+        {
+          "name": "MAG-7 | Heaven Guard",
+          "id": "skin-31a620b2b0c6"
+        },
+        {
+          "name": "MAC-10 | Heat",
+          "id": "skin-4ef0fd14ae8f"
+        },
+        {
+          "name": "SG 553 | Pulse",
+          "id": "skin-205233b2ccee"
+        },
+        {
+          "name": "FAMAS | Sergeant",
+          "id": "skin-8737ccb056e6"
+        },
+        {
+          "name": "USP-S | Guardian",
+          "id": "skin-9180ab4b5f86"
+        },
+        {
+          "name": "AK-47 | Redline",
+          "id": "skin-91a429af4a60"
+        },
+        {
+          "name": "P90 | Trigon",
+          "id": "skin-91abb2db43b7"
+        },
+        {
+          "name": "Nova | Antique",
+          "id": "skin-064fed483cd7"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4790",
+      "name": "Operation Riptide Case",
+      "contains": [
+        {
+          "name": "AUG | Plague",
+          "id": "skin-90b7437c4266"
+        },
+        {
+          "name": "Dual Berettas | Tread",
+          "id": "skin-5b3439856685"
+        },
+        {
+          "name": "G3SG1 | Keeping Tabs",
+          "id": "skin-4b59a9ff63bf"
+        },
+        {
+          "name": "MP7 | Guerrilla",
+          "id": "skin-b40b6df277a2"
+        },
+        {
+          "name": "PP-Bizon | Lumen",
+          "id": "skin-18341f97a949"
+        },
+        {
+          "name": "USP-S | Black Lotus",
+          "id": "skin-9c09911caf5c"
+        },
+        {
+          "name": "XM1014 | Watchdog",
+          "id": "skin-88cb1dcb9c18"
+        },
+        {
+          "name": "MAG-7 | BI83 Spectrum",
+          "id": "skin-fbe7862c26f8"
+        },
+        {
+          "name": "FAMAS | ZX Spectron",
+          "id": "skin-3a2e0cdd5472"
+        },
+        {
+          "name": "Five-SeveN | Boost Protocol",
+          "id": "skin-df168db99441"
+        },
+        {
+          "name": "MP9 | Mount Fuji",
+          "id": "skin-0d8df804e0af"
+        },
+        {
+          "name": "M4A4 | Spider Lily",
+          "id": "skin-d303b15d1f4f"
+        },
+        {
+          "name": "MAC-10 | Toybox",
+          "id": "skin-87390b8680ce"
+        },
+        {
+          "name": "Glock-18 | Snack Attack",
+          "id": "skin-cf4887fb0502"
+        },
+        {
+          "name": "SSG 08 | Turbo Peek",
+          "id": "skin-32bcc9d7f929"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4029",
+      "name": "Operation Vanguard Weapon Case",
+      "contains": [
+        {
+          "name": "G3SG1 | Murky",
+          "id": "skin-4c6267579ef5"
+        },
+        {
+          "name": "MAG-7 | Firestarter",
+          "id": "skin-1e54f68f29a6"
+        },
+        {
+          "name": "MP9 | Dart",
+          "id": "skin-70901934962c"
+        },
+        {
+          "name": "Five-SeveN | Urban Hazard",
+          "id": "skin-d2a66cdb3bf4"
+        },
+        {
+          "name": "UMP-45 | Delusion",
+          "id": "skin-737482aebb32"
+        },
+        {
+          "name": "Glock-18 | Grinder",
+          "id": "skin-d20050bb0d48"
+        },
+        {
+          "name": "M4A1-S | Basilisk",
+          "id": "skin-a9716a5f7bc2"
+        },
+        {
+          "name": "M4A4 | Griffin",
+          "id": "skin-d5a821e17b8c"
+        },
+        {
+          "name": "Sawed-Off | Highwayman",
+          "id": "skin-9fa47155a8a8"
+        },
+        {
+          "name": "P250 | Cartel",
+          "id": "skin-1ea3c927a8e1"
+        },
+        {
+          "name": "SCAR-20 | Cardiac",
+          "id": "skin-c43e6b146e94"
+        },
+        {
+          "name": "XM1014 | Tranquility",
+          "id": "skin-24cc378ff450"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4187",
+      "name": "Operation Wildfire Case",
+      "contains": [
+        {
+          "name": "PP-Bizon | Photic Zone",
+          "id": "skin-f1e676fd36be"
+        },
+        {
+          "name": "Dual Berettas | Cartel",
+          "id": "skin-df294c189613"
+        },
+        {
+          "name": "MAC-10 | Lapis Gator",
+          "id": "skin-c6ff1f1300c7"
+        },
+        {
+          "name": "SSG 08 | Necropos",
+          "id": "skin-f09be63883f9"
+        },
+        {
+          "name": "Tec-9 | Jambiya",
+          "id": "skin-f62914cda55c"
+        },
+        {
+          "name": "USP-S | Lead Conduit",
+          "id": "skin-c5f4d564ca7e"
+        },
+        {
+          "name": "FAMAS | Valence",
+          "id": "skin-24b781ebda0e"
+        },
+        {
+          "name": "Five-SeveN | Triumvirate",
+          "id": "skin-47d923c1512d"
+        },
+        {
+          "name": "Glock-18 | Royal Legion",
+          "id": "skin-71b2f3cff45c"
+        },
+        {
+          "name": "MAG-7 | Praetorian",
+          "id": "skin-31658eeb1561"
+        },
+        {
+          "name": "MP7 | Impire",
+          "id": "skin-8defd7296615"
+        },
+        {
+          "name": "AWP | Elite Build",
+          "id": "skin-f2cdadd8b557"
+        },
+        {
+          "name": "Desert Eagle | Kumicho Dragon",
+          "id": "skin-3fd39ac4ec6f"
+        },
+        {
+          "name": "Nova | Hyper Beast",
+          "id": "skin-d0090217a5a4"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4695",
+      "name": "Prisma 2 Case",
+      "contains": [
+        {
+          "name": "AUG | Tom Cat",
+          "id": "skin-42cc631beb8c"
+        },
+        {
+          "name": "AWP | Capillary",
+          "id": "skin-29f83d73bb6a"
+        },
+        {
+          "name": "CZ75-Auto | Distressed",
+          "id": "skin-9a5ab653ba62"
+        },
+        {
+          "name": "Desert Eagle | Blue Ply",
+          "id": "skin-5293f56bb6b8"
+        },
+        {
+          "name": "MP5-SD | Desert Strike",
+          "id": "skin-d536309c3714"
+        },
+        {
+          "name": "Negev | Prototype",
+          "id": "skin-c31f180e6a50"
+        },
+        {
+          "name": "R8 Revolver | Bone Forged",
+          "id": "skin-3c54e05cbb62"
+        },
+        {
+          "name": "P2000 | Acid Etched",
+          "id": "skin-dd7837484577"
+        },
+        {
+          "name": "Sawed-Off | Apocalypto",
+          "id": "skin-db4ae843fbd7"
+        },
+        {
+          "name": "SCAR-20 | Enforcer",
+          "id": "skin-803029f01b68"
+        },
+        {
+          "name": "SG 553 | Darkwing",
+          "id": "skin-d00c49e52bd9"
+        },
+        {
+          "name": "SSG 08 | Fever Dream",
+          "id": "skin-e5f08d307bdd"
+        },
+        {
+          "name": "AK-47 | Phantom Disruptor",
+          "id": "skin-45686ca4a063"
+        },
+        {
+          "name": "MAC-10 | Disco Tech",
+          "id": "skin-f5a050fa5280"
+        },
+        {
+          "name": "MAG-7 | Justice",
+          "id": "skin-a71a424b6eb1"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4598",
+      "name": "Prisma Case",
+      "contains": [
+        {
+          "name": "FAMAS | Crypsis",
+          "id": "skin-c5816102c9ab"
+        },
+        {
+          "name": "AK-47 | Uncharted",
+          "id": "skin-9a7c16468868"
+        },
+        {
+          "name": "MAC-10 | Whitefish",
+          "id": "skin-1541026f04e1"
+        },
+        {
+          "name": "Galil AR | Akoben",
+          "id": "skin-ea691ab700a8"
+        },
+        {
+          "name": "MP7 | Mischief",
+          "id": "skin-5c41a3861543"
+        },
+        {
+          "name": "P250 | Verdigris",
+          "id": "skin-a29bf383aa7d"
+        },
+        {
+          "name": "P90 | Off World",
+          "id": "skin-b37ee36feb54"
+        },
+        {
+          "name": "AWP | Atheris",
+          "id": "skin-d6cf8565026b"
+        },
+        {
+          "name": "Tec-9 | Bamboozle",
+          "id": "skin-c310cd1bc7ff"
+        },
+        {
+          "name": "Desert Eagle | Light Rail",
+          "id": "skin-2a0e222beb58"
+        },
+        {
+          "name": "MP5-SD | Gauss",
+          "id": "skin-640691d10403"
+        },
+        {
+          "name": "UMP-45 | Moonrise",
+          "id": "skin-b720620ba156"
+        },
+        {
+          "name": "R8 Revolver | Skull Crusher",
+          "id": "skin-1a044032aec8"
+        },
+        {
+          "name": "AUG | Momentum",
+          "id": "skin-4280698b46ee"
+        },
+        {
+          "name": "XM1014 | Incinegator",
+          "id": "skin-ee5f48068381"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4846",
+      "name": "Recoil Case",
+      "contains": [
+        {
+          "name": "FAMAS | Meow 36",
+          "id": "skin-14669f15615e"
+        },
+        {
+          "name": "Galil AR | Destroyer",
+          "id": "skin-8300d759e7a9"
+        },
+        {
+          "name": "M4A4 | Poly Mag",
+          "id": "skin-35998e06d00e"
+        },
+        {
+          "name": "MAC-10 | Monkeyflage",
+          "id": "skin-cf8d25d8a85c"
+        },
+        {
+          "name": "Negev | Drop Me",
+          "id": "skin-128166c2642e"
+        },
+        {
+          "name": "UMP-45 | Roadblock",
+          "id": "skin-de854ad43079"
+        },
+        {
+          "name": "Glock-18 | Winterized",
+          "id": "skin-2a4119de0db9"
+        },
+        {
+          "name": "R8 Revolver | Crazy 8",
+          "id": "skin-ab0f49fac59d"
+        },
+        {
+          "name": "M249 | Downtown",
+          "id": "skin-302f05527562"
+        },
+        {
+          "name": "SG 553 | Dragon Tech",
+          "id": "skin-9acc418fe0ad"
+        },
+        {
+          "name": "P90 | Vent Rush",
+          "id": "skin-e2b145a9faa7"
+        },
+        {
+          "name": "Dual Berettas | Flora Carnivora",
+          "id": "skin-459ac0342b48"
+        },
+        {
+          "name": "AK-47 | Ice Coaled",
+          "id": "skin-f10cd3871578"
+        },
+        {
+          "name": "P250 | Visions",
+          "id": "skin-5f1071439b89"
+        },
+        {
+          "name": "Sawed-Off | Kiss\u2665Love",
+          "id": "skin-6f81f65a9d91"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4880",
+      "name": "Revolution Case",
+      "contains": [
+        {
+          "name": "MAG-7 | Insomnia",
+          "id": "skin-e6a7543c4187"
+        },
+        {
+          "name": "MP9 | Featherweight",
+          "id": "skin-2f564d56b7ff"
+        },
+        {
+          "name": "SCAR-20 | Fragments",
+          "id": "skin-05d5c801f287"
+        },
+        {
+          "name": "P250 | Re.built",
+          "id": "skin-db200bb3a1ef"
+        },
+        {
+          "name": "MP5-SD | Liquidation",
+          "id": "skin-d87f89df4191"
+        },
+        {
+          "name": "SG 553 | Cyberforce",
+          "id": "skin-79472cd37595"
+        },
+        {
+          "name": "Tec-9 | Rebel",
+          "id": "skin-e5141cf036fa"
+        },
+        {
+          "name": "M4A1-S | Emphorosaur-S",
+          "id": "skin-e4cd5a266934"
+        },
+        {
+          "name": "Glock-18 | Umbral Rabbit",
+          "id": "skin-99526dbb85e6"
+        },
+        {
+          "name": "MAC-10 | Sakkaku",
+          "id": "skin-7815c7fae965"
+        },
+        {
+          "name": "R8 Revolver | Banana Cannon",
+          "id": "skin-f1184959b60b"
+        },
+        {
+          "name": "P90 | Neoqueen",
+          "id": "skin-2e0afbc14204"
+        },
+        {
+          "name": "AWP | Duality",
+          "id": "skin-d42f9ca97ef6"
+        },
+        {
+          "name": "UMP-45 | Wild Child",
+          "id": "skin-f04de3b20f62"
+        },
+        {
+          "name": "P2000 | Wicked Sick",
+          "id": "skin-c36fdc469906"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4186",
+      "name": "Revolver Case",
+      "contains": [
+        {
+          "name": "R8 Revolver | Crimson Web",
+          "id": "skin-839dad0ad981"
+        },
+        {
+          "name": "AUG | Ricochet",
+          "id": "skin-ea3ddb4cfeb4"
+        },
+        {
+          "name": "Desert Eagle | Corinthian",
+          "id": "skin-d19d99db7c52"
+        },
+        {
+          "name": "P2000 | Imperial",
+          "id": "skin-a2c3eeca40db"
+        },
+        {
+          "name": "Sawed-Off | Yorick",
+          "id": "skin-e62659639aba"
+        },
+        {
+          "name": "SCAR-20 | Outbreak",
+          "id": "skin-c367da09c5bb"
+        },
+        {
+          "name": "PP-Bizon | Fuel Rod",
+          "id": "skin-13af73ca7ca5"
+        },
+        {
+          "name": "Five-SeveN | Retrobution",
+          "id": "skin-ef297140e6ea"
+        },
+        {
+          "name": "Negev | Power Loader",
+          "id": "skin-69c57b0e17a5"
+        },
+        {
+          "name": "SG 553 | Tiger Moth",
+          "id": "skin-460926660df2"
+        },
+        {
+          "name": "Tec-9 | Avalanche",
+          "id": "skin-4a49656a91ca"
+        },
+        {
+          "name": "XM1014 | Teclu Burner",
+          "id": "skin-3932487f357b"
+        },
+        {
+          "name": "AK-47 | Point Disarray",
+          "id": "skin-28b915dc6c9c"
+        },
+        {
+          "name": "G3SG1 | The Executioner",
+          "id": "skin-b0c24d905a01"
+        },
+        {
+          "name": "P90 | Shapewood",
+          "id": "skin-d866f26d9587"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4138",
+      "name": "Shadow Case",
+      "contains": [
+        {
+          "name": "Dual Berettas | Dualing Dragons",
+          "id": "skin-3b525708df85"
+        },
+        {
+          "name": "FAMAS | Survivor Z",
+          "id": "skin-4a4571ce6fe7"
+        },
+        {
+          "name": "Glock-18 | Wraiths",
+          "id": "skin-c9c83de22ecf"
+        },
+        {
+          "name": "MAC-10 | Rangeen",
+          "id": "skin-3bf986f6377c"
+        },
+        {
+          "name": "MAG-7 | Cobalt Core",
+          "id": "skin-0bc881325706"
+        },
+        {
+          "name": "SCAR-20 | Green Marine",
+          "id": "skin-2fc3d0e05945"
+        },
+        {
+          "name": "XM1014 | Scumbria",
+          "id": "skin-dd5e6f7c90cb"
+        },
+        {
+          "name": "Galil AR | Stone Cold",
+          "id": "skin-3d7cafe33cee"
+        },
+        {
+          "name": "M249 | Nebula Crusader",
+          "id": "skin-fe2ecdf6f921"
+        },
+        {
+          "name": "MP7 | Special Delivery",
+          "id": "skin-3994ae535237"
+        },
+        {
+          "name": "P250 | Wingshot",
+          "id": "skin-aa792cc15a05"
+        },
+        {
+          "name": "AK-47 | Frontside Misty",
+          "id": "skin-1e9f98a04b79"
+        },
+        {
+          "name": "G3SG1 | Flux",
+          "id": "skin-042695b22889"
+        },
+        {
+          "name": "SSG 08 | Big Iron",
+          "id": "skin-8d0a500e57c0"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4620",
+      "name": "Shattered Web Case",
+      "contains": [
+        {
+          "name": "MP5-SD | Acid Wash",
+          "id": "skin-12f67f052f95"
+        },
+        {
+          "name": "Nova | Plume",
+          "id": "skin-d9b6c949df6f"
+        },
+        {
+          "name": "G3SG1 | Black Sand",
+          "id": "skin-c7f19d69db98"
+        },
+        {
+          "name": "R8 Revolver | Memento",
+          "id": "skin-2c0c9abe25f9"
+        },
+        {
+          "name": "Dual Berettas | Balance",
+          "id": "skin-6f46742a68e4"
+        },
+        {
+          "name": "SCAR-20 | Torn",
+          "id": "skin-6bff4afdb6f2"
+        },
+        {
+          "name": "M249 | Warbird",
+          "id": "skin-af475732c9cd"
+        },
+        {
+          "name": "PP-Bizon | Embargo",
+          "id": "skin-de365c1a71ad"
+        },
+        {
+          "name": "AK-47 | Rat Rod",
+          "id": "skin-fbda3c593717"
+        },
+        {
+          "name": "AUG | Arctic Wolf",
+          "id": "skin-11c6b11248f9"
+        },
+        {
+          "name": "MP7 | Neon Ply",
+          "id": "skin-a16b386af5bb"
+        },
+        {
+          "name": "P2000 | Obsidian",
+          "id": "skin-3c3bc3fa44dc"
+        },
+        {
+          "name": "Tec-9 | Decimator",
+          "id": "skin-0abab7de168d"
+        },
+        {
+          "name": "SG 553 | Colony IV",
+          "id": "skin-5b6e17f145f5"
+        },
+        {
+          "name": "SSG 08 | Bloodshot",
+          "id": "skin-eba70ef89c7b"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4747",
+      "name": "Snakebite Case",
+      "contains": [
+        {
+          "name": "SG 553 | Heavy Metal",
+          "id": "skin-fff2ecbae8e7"
+        },
+        {
+          "name": "Glock-18 | Clear Polymer",
+          "id": "skin-955f32e49387"
+        },
+        {
+          "name": "M249 | O.S.I.P.R.",
+          "id": "skin-c6f056b9dbbc"
+        },
+        {
+          "name": "CZ75-Auto | Circaetus",
+          "id": "skin-feea98c5ab41"
+        },
+        {
+          "name": "UMP-45 | Oscillator",
+          "id": "skin-cfdaf2a78083"
+        },
+        {
+          "name": "R8 Revolver | Junk Yard",
+          "id": "skin-503060091440"
+        },
+        {
+          "name": "Nova | Windblown",
+          "id": "skin-0c7be2632ca1"
+        },
+        {
+          "name": "P250 | Cyber Shell",
+          "id": "skin-24c6ed776121"
+        },
+        {
+          "name": "Negev | dev_texture",
+          "id": "skin-bce9af58ff21"
+        },
+        {
+          "name": "MAC-10 | Button Masher",
+          "id": "skin-d5acd24fcb47"
+        },
+        {
+          "name": "Desert Eagle | Trigger Discipline",
+          "id": "skin-337794166cad"
+        },
+        {
+          "name": "AK-47 | Slate",
+          "id": "skin-48e1c7c5df5e"
+        },
+        {
+          "name": "MP9 | Food Chain",
+          "id": "skin-6d14d557c648"
+        },
+        {
+          "name": "XM1014 | XOXO",
+          "id": "skin-dad23c017c83"
+        },
+        {
+          "name": "Galil AR | Chromatic Aberration",
+          "id": "skin-69f2e17b78f2"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4403",
+      "name": "Spectrum 2 Case",
+      "contains": [
+        {
+          "name": "Sawed-Off | Morris",
+          "id": "skin-9be5df6c224c"
+        },
+        {
+          "name": "AUG | Triqua",
+          "id": "skin-9ecc088bd04a"
+        },
+        {
+          "name": "G3SG1 | Hunter",
+          "id": "skin-b2c0d4a8e5c4"
+        },
+        {
+          "name": "Glock-18 | Off World",
+          "id": "skin-bd5f006d65a3"
+        },
+        {
+          "name": "MAC-10 | Oceanic",
+          "id": "skin-9b16f88ae206"
+        },
+        {
+          "name": "Tec-9 | Cracked Opal",
+          "id": "skin-45168379dce2"
+        },
+        {
+          "name": "SCAR-20 | Jungle Slipstream",
+          "id": "skin-5c7aa5998b21"
+        },
+        {
+          "name": "MP9 | Goo",
+          "id": "skin-679351fdbe47"
+        },
+        {
+          "name": "SG 553 | Phantom",
+          "id": "skin-a3acd40fcd30"
+        },
+        {
+          "name": "CZ75-Auto | Tacticat",
+          "id": "skin-0ba56fdaa179"
+        },
+        {
+          "name": "UMP-45 | Exposure",
+          "id": "skin-fe7065d1a17d"
+        },
+        {
+          "name": "XM1014 | Ziggy",
+          "id": "skin-56ee85216316"
+        },
+        {
+          "name": "PP-Bizon | High Roller",
+          "id": "skin-a0695188a122"
+        },
+        {
+          "name": "M4A1-S | Leaded Glass",
+          "id": "skin-c9be0566433c"
+        },
+        {
+          "name": "R8 Revolver | Llama Cannon",
+          "id": "skin-4cb968c36e88"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4351",
+      "name": "Spectrum Case",
+      "contains": [
+        {
+          "name": "PP-Bizon | Jungle Slipstream",
+          "id": "skin-f945b5be9ee1"
+        },
+        {
+          "name": "SCAR-20 | Blueprint",
+          "id": "skin-2501d2df72d4"
+        },
+        {
+          "name": "Desert Eagle | Oxide Blaze",
+          "id": "skin-8f997b65f837"
+        },
+        {
+          "name": "Five-SeveN | Capillary",
+          "id": "skin-32ee365f968a"
+        },
+        {
+          "name": "MP7 | Akoben",
+          "id": "skin-fa522c8e6ebb"
+        },
+        {
+          "name": "P250 | Ripple",
+          "id": "skin-bce064b53f43"
+        },
+        {
+          "name": "Sawed-Off | Zander",
+          "id": "skin-68e37aff8fd3"
+        },
+        {
+          "name": "Galil AR | Crimson Tsunami",
+          "id": "skin-1f899f97bd99"
+        },
+        {
+          "name": "M249 | Emerald Poison Dart",
+          "id": "skin-61f4c5cf38a6"
+        },
+        {
+          "name": "MAC-10 | Last Dive",
+          "id": "skin-d3caeffc5ec8"
+        },
+        {
+          "name": "UMP-45 | Scaffold",
+          "id": "skin-b0c874f3f971"
+        },
+        {
+          "name": "XM1014 | Seasons",
+          "id": "skin-bc2d596ca9ca"
+        },
+        {
+          "name": "AWP | Fever Dream",
+          "id": "skin-d85f6159fe4a"
+        },
+        {
+          "name": "CZ75-Auto | Xiangliu",
+          "id": "skin-d1f0620f06f3"
+        },
+        {
+          "name": "M4A1-S | Decimator",
+          "id": "skin-7b3af96bd1e4"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-4009",
+      "name": "Winter Offensive Weapon Case",
+      "contains": [
+        {
+          "name": "Galil AR | Sandstorm",
+          "id": "skin-4a48af339615"
+        },
+        {
+          "name": "Five-SeveN | Kami",
+          "id": "skin-592da919e2a7"
+        },
+        {
+          "name": "M249 | Magma",
+          "id": "skin-3f7f4a9702ef"
+        },
+        {
+          "name": "PP-Bizon | Cobalt Halftone",
+          "id": "skin-8ba5e5f3632f"
+        },
+        {
+          "name": "FAMAS | Pulse",
+          "id": "skin-2930dffc8ea9"
+        },
+        {
+          "name": "Dual Berettas | Marina",
+          "id": "skin-6c5c32b4624e"
+        },
+        {
+          "name": "MP9 | Rose Iron",
+          "id": "skin-65b73b6b9f0a"
+        },
+        {
+          "name": "Nova | Rising Skull",
+          "id": "skin-88e63f9b34df"
+        },
+        {
+          "name": "M4A1-S | Guardian",
+          "id": "skin-f7d21206f3a7"
+        },
+        {
+          "name": "P250 | Mehndi",
+          "id": "skin-1a7c17796193"
+        },
+        {
+          "name": "AWP | Redline",
+          "id": "skin-5c4c6649f0ba"
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-sealed-dead-hand-terminal",
+      "name": "Sealed Dead Hand Terminal",
+      "contains": [
+        {
+          "name": "P90 | Deathgaze",
+          "id": null
+        },
+        {
+          "name": "P250 | Kintsugi",
+          "id": null
+        },
+        {
+          "name": "AK-47 | Crane Flight",
+          "id": null
+        },
+        {
+          "name": "MP9 | Urban Sovereign",
+          "id": null
+        },
+        {
+          "name": "Galil AR | Galigator",
+          "id": null
+        },
+        {
+          "name": "MP7 | Amberline",
+          "id": null
+        },
+        {
+          "name": "M4A1-S | Electrum",
+          "id": null
+        },
+        {
+          "name": "Desert Eagle | Firebreathing",
+          "id": null
+        },
+        {
+          "name": "PP-Bizon | RMX",
+          "id": null
+        },
+        {
+          "name": "USP-S | Silent Shot",
+          "id": null
+        },
+        {
+          "name": "Five-SeveN | Dark Polymer",
+          "id": null
+        },
+        {
+          "name": "Sawed-Off | Fusion",
+          "id": null
+        },
+        {
+          "name": "UMP-45 | Fragment",
+          "id": null
+        },
+        {
+          "name": "M4A4 | Zubastick",
+          "id": null
+        },
+        {
+          "name": "M249 | Bock Blocks",
+          "id": null
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-sealed-genesis-terminal",
+      "name": "Sealed Genesis Terminal",
+      "contains": [
+        {
+          "name": "Glock-18 | Mirror Mosaic",
+          "id": null
+        },
+        {
+          "name": "MP7 | Smoking Kills",
+          "id": null
+        },
+        {
+          "name": "AWP | Ice Coaled",
+          "id": null
+        },
+        {
+          "name": "UMP-45 | Continuum",
+          "id": null
+        },
+        {
+          "name": "MAC-10 | Cat Fight",
+          "id": null
+        },
+        {
+          "name": "Dual Berettas | Angel Eyes",
+          "id": null
+        },
+        {
+          "name": "M4A1-S | Liquidation",
+          "id": null
+        },
+        {
+          "name": "Nova | Ocular",
+          "id": null
+        },
+        {
+          "name": "MP5-SD | Focus",
+          "id": null
+        },
+        {
+          "name": "MAG-7 | MAGnitude",
+          "id": null
+        },
+        {
+          "name": "P250 | Bullfrog",
+          "id": null
+        },
+        {
+          "name": "MP9 | Broken Record",
+          "id": null
+        },
+        {
+          "name": "P2000 | Red Wing",
+          "id": null
+        },
+        {
+          "name": "AUG | Trigger Discipline",
+          "id": null
+        },
+        {
+          "name": "SCAR-20 | Caged",
+          "id": null
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-fever-case",
+      "name": "Fever Case",
+      "contains": [
+        {
+          "name": "UMP-45 | K.O. Factory",
+          "id": null
+        },
+        {
+          "name": "Glock-18 | Shinobu",
+          "id": null
+        },
+        {
+          "name": "AK-47 | Searing Rage",
+          "id": null
+        },
+        {
+          "name": "Zeus x27 | Tosai",
+          "id": null
+        },
+        {
+          "name": "P90 | Wave Breaker",
+          "id": null
+        },
+        {
+          "name": "Nova | Rising Sun",
+          "id": null
+        },
+        {
+          "name": "Galil AR | Control",
+          "id": null
+        },
+        {
+          "name": "Desert Eagle | Serpent Strike",
+          "id": null
+        },
+        {
+          "name": "XM1014 | Mockingbird",
+          "id": null
+        },
+        {
+          "name": "USP-S | PC-GRN",
+          "id": null
+        },
+        {
+          "name": "SSG 08 | Memorial",
+          "id": null
+        },
+        {
+          "name": "P2000 | Sure Grip",
+          "id": null
+        },
+        {
+          "name": "MP9 | Nexus",
+          "id": null
+        },
+        {
+          "name": "MAG-7 | Resupply",
+          "id": null
+        },
+        {
+          "name": "M4A4 | Choppa",
+          "id": null
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-gallery-case",
+      "name": "Gallery Case",
+      "contains": [
+        {
+          "name": "UMP-45 | Neo-Noir",
+          "id": null
+        },
+        {
+          "name": "P250 | Epicenter",
+          "id": null
+        },
+        {
+          "name": "AK-47 | The Outsiders",
+          "id": null
+        },
+        {
+          "name": "SSG 08 | Rapid Transit",
+          "id": null
+        },
+        {
+          "name": "P90 | Randy Rush",
+          "id": null
+        },
+        {
+          "name": "MAC-10 | Saib\u0101 Oni",
+          "id": null
+        },
+        {
+          "name": "M4A4 | Turbine",
+          "id": null
+        },
+        {
+          "name": "Dual Berettas | Hydro Strike",
+          "id": null
+        },
+        {
+          "name": "USP-S | 27",
+          "id": null
+        },
+        {
+          "name": "SCAR-20 | Trail Blazer",
+          "id": null
+        },
+        {
+          "name": "R8 Revolver | Tango",
+          "id": null
+        },
+        {
+          "name": "MP5-SD | Statics",
+          "id": null
+        },
+        {
+          "name": "M249 | Hypnosis",
+          "id": null
+        },
+        {
+          "name": "Desert Eagle | Calligraffiti",
+          "id": null
+        },
+        {
+          "name": "AUG | Luxe Trim",
+          "id": null
+        }
+      ],
+      "contains_rare": []
+    },
+    {
+      "id": "crate-kilowatt-case",
+      "name": "Kilowatt Case",
+      "contains": [
+        {
+          "name": "USP-S | Jawbreaker",
+          "id": null
+        },
+        {
+          "name": "Zeus x27 | Olympus",
+          "id": null
+        },
+        {
+          "name": "M4A1-S | Black Lotus",
+          "id": null
+        },
+        {
+          "name": "Sawed-Off | Analog Input",
+          "id": null
+        },
+        {
+          "name": "MP7 | Just Smile",
+          "id": null
+        },
+        {
+          "name": "Five-SeveN | Hybrid",
+          "id": null
+        },
+        {
+          "name": "M4A4 | Etch Lord",
+          "id": null
+        },
+        {
+          "name": "Glock-18 | Block-18",
+          "id": null
+        },
+        {
+          "name": "XM1014 | Irezumi",
+          "id": null
+        },
+        {
+          "name": "UMP-45 | Motorized",
+          "id": null
+        },
+        {
+          "name": "Tec-9 | Slag",
+          "id": null
+        },
+        {
+          "name": "SSG 08 | Dezastre",
+          "id": null
+        },
+        {
+          "name": "Nova | Dark Sigil",
+          "id": null
+        },
+        {
+          "name": "MAC-10 | Light Box",
+          "id": null
+        },
+        {
+          "name": "Dual Berettas | Hideout",
+          "id": null
+        }
+      ],
+      "contains_rare": []
+    }
+  ]
+}
